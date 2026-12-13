@@ -1,0 +1,86 @@
+{
+  "corpus": "/app/data/corpus_2026.jsonl",
+  "questions": "/app/data/fresh_2026.jsonl",
+  "n_questions": 125,
+  "collections": {
+    "lines": "hw2_lines_0becfd82a86b",
+    "chars": "hw2_chars_6b24036d7d8c"
+  },
+  "chunks": {
+    "lines": 6902,
+    "chars": 2575
+  },
+  "gold_coverage": {
+    "lines": 123,
+    "chars": 116
+  },
+  "curves": {
+    "lines": {
+      "1": 0.832,
+      "3": 0.936,
+      "5": 0.952,
+      "10": 0.952
+    },
+    "chars": {
+      "1": 0.48,
+      "3": 0.64,
+      "5": 0.736,
+      "10": 0.792
+    }
+  },
+  "hybrid": [
+    [
+      "lines",
+      "вектор",
+      "0.832",
+      "0.936",
+      "0.952",
+      "0.952"
+    ],
+    [
+      "lines",
+      "слова",
+      "0.880",
+      "0.952",
+      "0.952",
+      "0.976"
+    ],
+    [
+      "lines",
+      "гибрид RRF",
+      "0.864",
+      "0.960",
+      "0.968",
+      "0.976"
+    ],
+    [
+      "chars",
+      "вектор",
+      "0.480",
+      "0.640",
+      "0.736",
+      "0.792"
+    ],
+    [
+      "chars",
+      "слова",
+      "0.720",
+      "0.824",
+      "0.848",
+      "0.888"
+    ],
+    [
+      "chars",
+      "гибрид RRF",
+      "0.632",
+      "0.784",
+      "0.840",
+      "0.904"
+    ]
+  ],
+  "chosen_k": 3,
+  "embedding_model": "openai/text-embedding-3-small",
+  "dimensions": 512,
+  "new_embeddings": 9575,
+  "embedding_api_calls": 151
+}

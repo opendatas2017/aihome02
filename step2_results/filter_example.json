@@ -1,0 +1,30 @@
+{
+  "question": "On what date did Ukraine boycott the closing ceremony of the 2026 Winter Paralympics?",
+  "filter": "page == \"2026 in Ukraine\"",
+  "hits": [
+    {
+      "id": 2826,
+      "score": 0.8086275458335876,
+      "section": "March",
+      "url": "https://en.wikipedia.org/wiki/2026_in_Ukraine",
+      "text": "15 March – Ukraine boycotts the closing ceremony of the 2026 Winter Paralympics in Italy in protest over Russian athletes being allowed to compete under the Russian flag after the lifting of sanctions imposed over the Russian invasion in 2022.",
+      "page": "2026 in Ukraine"
+    },
+    {
+      "id": 2823,
+      "score": 0.7969909310340881,
+      "section": "March",
+      "url": "https://en.wikipedia.org/wiki/2026_in_Ukraine",
+      "text": "Ukraine boycotts the opening ceremony of the 2026 Winter Paralympics in Italy in protest over Russian athletes being allowed to compete under the Russian flag after the lifting of sanctions imposed over the Russian invasion in 2022.",
+      "page": "2026 in Ukraine"
+    },
+    {
+      "id": 2815,
+      "score": 0.660402238368988,
+      "section": "February",
+      "url": "https://en.wikipedia.org/wiki/2026_in_Ukraine",
+      "text": "6–22 February – Ukraine at the 2026 Winter Olympics",
+      "page": "2026 in Ukraine"
+    }
+  ]
+}
